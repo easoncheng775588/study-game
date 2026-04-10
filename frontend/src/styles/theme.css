@@ -1,0 +1,124 @@
+/* 数学小达人 - 儿童友好配色方案 */
+
+:root {
+  /* 阳光成长系（默认） */
+  --primary-color: #FF9F43;
+  --secondary-color: #54A0FF;
+  --success-color: #00D84A;
+  --warning-color: #FECA57;
+  --background-color: #FFF9E6;
+  --card-bg-color: #FFFFFF;
+  --text-color: #2D3436;
+  --border-radius: 12px;
+}
+
+/* 森林探险系 */
+[data-theme='forest'] {
+  --primary-color: #00B894;
+  --secondary-color: #81ECEC;
+  --success-color: #55EFC4;
+  --warning-color: #FFEAA7;
+  --background-color: #F0FFF4;
+  --card-bg-color: #FFFFFF;
+  --text-color: #2D3436;
+}
+
+/* 星空探索系 */
+[data-theme='space'] {
+  --primary-color: #6C5CE7;
+  --secondary-color: #A29BFE;
+  --success-color: #00CEC9;
+  --warning-color: #FDCB6E;
+  --background-color: #F8F9FF;
+  --card-bg-color: #FFFFFF;
+  --text-color: #2D3436;
+}
+
+/* 全局样式 */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Nunito', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+/* 游戏卡片样式 */
+.game-card {
+  background: var(--card-bg-color);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+}
+
+/* 按钮动画 */
+.game-button {
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.game-button:hover {
+  transform: scale(1.05);
+}
+
+.game-button:active {
+  transform: scale(0.95);
+}
+
+/* 答对动画 */
+@keyframes correct-answer {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.correct-animation {
+  animation: correct-answer 0.5s ease;
+  background-color: var(--success-color) !important;
+}
+
+/* 答错动画 */
+@keyframes wrong-answer {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+.wrong-animation {
+  animation: wrong-answer 0.5s ease;
+  background-color: #FF6B6B !important;
+}
+
+/* 金币飞入动画 */
+@keyframes coin-fly {
+  0% { 
+    opacity: 0;
+    transform: translateY(0) scale(0.5);
+  }
+  100% { 
+    opacity: 1;
+    transform: translateY(-50px) scale(1);
+  }
+}
+
+.coin-animation {
+  animation: coin-fly 0.8s ease-out;
+}
+
+/* 连击提示 */
+@keyframes combo-popup {
+  0% { opacity: 0; transform: scale(0.5); }
+  50% { opacity: 1; transform: scale(1.2); }
+  100% { opacity: 0; transform: scale(1); }
+}
+
+.combo-animation {
+  animation: combo-popup 1s ease-out;
+  position: absolute;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--warning-color);
+}
