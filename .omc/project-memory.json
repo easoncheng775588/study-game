@@ -1,0 +1,297 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1775821970432,
+  "projectRoot": "/Users/easoncheng/Documents/AI_Workspace/math-game",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "backend": {
+      "path": "backend",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1775821970388,
+      "keyFiles": [
+        "pom.xml"
+      ]
+    },
+    "frontend": {
+      "path": "frontend",
+      "purpose": null,
+      "fileCount": 10,
+      "lastAccessed": 1775821970388,
+      "keyFiles": [
+        "README.md",
+        "eslint.config.js",
+        "index.html",
+        "package-lock.json",
+        "package.json"
+      ]
+    },
+    "openspec": {
+      "path": "openspec",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1775821970389,
+      "keyFiles": []
+    },
+    "backend/src": {
+      "path": "backend/src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1775821970389,
+      "keyFiles": []
+    },
+    "frontend/dist": {
+      "path": "frontend/dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 3,
+      "lastAccessed": 1775821970392,
+      "keyFiles": [
+        "favicon.svg",
+        "icons.svg",
+        "index.html"
+      ]
+    },
+    "frontend/node_modules": {
+      "path": "frontend/node_modules",
+      "purpose": "Dependencies",
+      "fileCount": 1,
+      "lastAccessed": 1775821970394,
+      "keyFiles": []
+    },
+    "frontend/public": {
+      "path": "frontend/public",
+      "purpose": "Public files",
+      "fileCount": 2,
+      "lastAccessed": 1775821970395,
+      "keyFiles": [
+        "favicon.svg",
+        "icons.svg"
+      ]
+    },
+    "frontend/src": {
+      "path": "frontend/src",
+      "purpose": "Source code",
+      "fileCount": 4,
+      "lastAccessed": 1775821970396,
+      "keyFiles": [
+        "App.css",
+        "App.tsx",
+        "index.css"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "backend/src/main/java/com/mathgame/entity/GameSession.java",
+      "accessCount": 3,
+      "lastAccessed": 1775822495846,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/repository/QuestionRepository.java",
+      "accessCount": 2,
+      "lastAccessed": 1775822288079,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/entity/User.java",
+      "accessCount": 2,
+      "lastAccessed": 1775822532197,
+      "type": "file"
+    },
+    {
+      "path": "frontend/package.json",
+      "accessCount": 1,
+      "lastAccessed": 1775822052438,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/controller/AuthController.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822057619,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/service/AuthService.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822057640,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/dto/ApiResponse.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822057669,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/entity/Question.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822057777,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/stores/authStore.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775822088565,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/pages/Login.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1775822088580,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/stores/themeStore.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775822088589,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1775822088618,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/stores/gameStore.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775822088627,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/services/api.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775822088685,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/services/authService.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775822098098,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/styles/theme.css",
+      "accessCount": 1,
+      "lastAccessed": 1775822098152,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/pages/Login.css",
+      "accessCount": 1,
+      "lastAccessed": 1775822098205,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/services/gameService.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775822156801,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/dto/QuestionRequest.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822202030,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/dto/QuestionResponse.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822202140,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/service/QuestionService.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822202249,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/controller/QuestionController.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822202357,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/dto/GameStartRequest.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822313753,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/dto/AnswerRequest.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822313860,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/dto/GameSessionResponse.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822313966,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/dto/AnswerResultResponse.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822314073,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/repository/GameSessionRepository.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822326496,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/pages/Game.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1775822386745,
+      "type": "file"
+    },
+    {
+      "path": "frontend/src/pages/Game.css",
+      "accessCount": 1,
+      "lastAccessed": 1775822386856,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/service/GameService.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822495962,
+      "type": "file"
+    },
+    {
+      "path": "backend/src/main/java/com/mathgame/controller/GameController.java",
+      "accessCount": 1,
+      "lastAccessed": 1775822496073,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

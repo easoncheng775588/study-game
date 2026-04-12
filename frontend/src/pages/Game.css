@@ -1,0 +1,125 @@
+.game-container {
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.game-header {
+  width: 100%;
+  max-width: 800px;
+}
+
+.info-card {
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.question-card {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  padding: 32px;
+}
+
+.question-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.question-content {
+  text-align: center;
+  color: var(--text-color);
+  font-weight: 700;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.option-button {
+  border-radius: 16px;
+  border: 3px solid var(--primary-color);
+  background: var(--card-bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+.option-button:hover:not(:disabled) {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  background: var(--primary-color);
+  color: white;
+}
+
+.option-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.option-button.correct {
+  background: var(--success-color) !important;
+  border-color: var(--success-color) !important;
+  color: white !important;
+  animation: correct-answer 0.5s ease;
+}
+
+.option-button.wrong {
+  background: #FF6B6B !important;
+  border-color: #FF6B6B !important;
+  color: white !important;
+  animation: wrong-answer 0.5s ease;
+}
+
+.combo-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+  animation: combo-popup 1s ease-out;
+  pointer-events: none;
+}
+
+@keyframes combo-popup {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.5);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.2);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* 响应式布局 */
+@media (max-width: 768px) {
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .question-content {
+    font-size: 24px !important;
+  }
+
+  .option-button {
+    height: 60px !important;
+    font-size: 18px !important;
+  }
+}

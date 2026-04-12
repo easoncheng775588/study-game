@@ -6,17 +6,21 @@ import com.mathgame.dto.RegisterRequest;
 import com.mathgame.entity.User;
 import com.mathgame.repository.UserRepository;
 import com.mathgame.security.JwtTokenProvider;
-import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 @Service
-@RequiredArgsConstructor
 public class AuthService {
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
     private final JwtTokenProvider jwtTokenProvider;
+
+    public AuthService(UserRepository userRepository, PasswordEncoder passwordEncoder, JwtTokenProvider jwtTokenProvider) {
+        this.userRepository = userRepository;
+        this.passwordEncoder = passwordEncoder;
+        this.jwtTokenProvider = jwtTokenProvider;
+    }
 
     @Transactional
     public AuthResponse register(RegisterRequest request) {
@@ -28,13 +32,12 @@ public class AuthService {
             throw new RuntimeException("邮箱已被注册");
         }
 
-        User user = User.builder()
-                .username(request.getUsername())
-                .password(passwordEncoder.encode(request.getPassword()))
-                .email(request.getEmail())
-                .gradeLevel(request.getGradeLevel())
-                .role(User.UserRole.CHILD)
-                .build();
+        User user = new User();
+        user.setUsername(request.getUsername());
+        user.setPassword(passwordEncoder.encode(request.getPassword()));
+        user.setEmail(request.getEmail());
+        user.setGradeLevel(request.getGradeLevel());
+        user.setRole(User.UserRole.CHILD);
 
         user = userRepository.save(user);
         String token = jwtTokenProvider.generateToken(user.getUsername());
